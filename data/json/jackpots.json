@@ -2,10 +2,10 @@
  "source": "lotteryguru.com",
  "games": {
   "lotto": {
-   "nextDraw": "2026-12-05",
+   "nextDraw": "2026-12-09",
    "nextJackpot": null,
-   "lastDraw": "2026-12-02",
-   "lastJackpot": 1500000
+   "lastDraw": "2026-12-05",
+   "lastJackpot": 2000000
   },
   "euromillions": {
    "nextDraw": "2026-12-08",
