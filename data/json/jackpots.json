@@ -8,8 +8,8 @@
    "lastJackpot": 2000000
   },
   "euromillions": {
-   "nextDraw": "2026-12-29",
-   "nextJackpot": 17000000,
+   "nextDraw": null,
+   "nextJackpot": null,
    "lastDraw": "2026-12-25",
    "lastJackpot": 54000000
   },
