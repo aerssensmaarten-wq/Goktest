@@ -1,5 +1,5 @@
 {
- "lastDraw": "2026-12-30",
+ "lastDraw": "2026-12-31",
  "games": [
   {
    "key": "lotto",
@@ -96,9 +96,9 @@
      "extraMax": 5
     }
    ],
-   "count": 329,
+   "count": 330,
    "first": "2023-11-06",
-   "last": "2026-12-28"
+   "last": "2026-12-31"
   },
   {
    "key": "vikinglotto",
